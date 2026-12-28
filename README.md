@@ -32,9 +32,8 @@ I enjoy sweating the small UI details — from smooth transitions and color harm
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=noug112233-web&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noug112233-web&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=noug112233-web&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
