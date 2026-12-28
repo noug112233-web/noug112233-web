@@ -12,11 +12,9 @@ I build clean, interactive, and visually polished web interfaces — focusing on
 
 ### 💡 About Me
 
-- 🌱 Currently sharpening my skills in **React**, **TypeScript**, **JavaScript (ES6+)**, and advanced **Array methods** (`map`, `filter`, `reduce`, `sort`).
-- 🎨 I care a lot about **UI/UX details** — color harmony, subtle hover effects, and clean component architecture.
-- 🚀 Building practical, real-world frontend projects like a **Personal Finance & Expense Tracker Dashboard** and interactive e-commerce components.
-- 🤝 Open to collaborating on frontend projects and growing with a great engineering team.
+Hi, I'm a Frontend Developer focused on building clean, interactive, and visually polished web interfaces using React, JavaScript, and modern CSS.
 
+I enjoy sweating the small UI details — from smooth transitions and color harmony to responsive layouts — while constantly sharpening my problem-solving skills in React state management and JavaScript fundamentals. Always learning, building real projects, and looking to grow with a great team.
 ---
 
 ### 🛠️ Tech Stack & Tools
